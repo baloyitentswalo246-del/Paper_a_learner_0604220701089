@@ -32,9 +32,11 @@ Run these commands locally in the project folder:
 ```bash
 git init
 git add .
-git commit -m "Create Learner Success Desk project"
+git commit -m "Add initial project stracture"
 git add .
-git commit -m "Add learner processing database GUI and game"
+git commit -m "Created and updated README.md"
+git add .
+git commit -m "Done with the project"
 git log --oneline
 ```
 A local Git repository is included with two commits documenting project setup and the completed features. Use `git log --oneline` to inspect it.
