@@ -215,7 +215,10 @@ class LearnerApp:
         ttk.Button(window, text="New Game", command=new_game).pack(side="left", padx=5)
  
 def main():
-    pass
+    initialise()
+    root = tk.Tk()
+    LearnerApp(root)
+    root.mainloop()
 
 if __name__ == "__main__":
     main()

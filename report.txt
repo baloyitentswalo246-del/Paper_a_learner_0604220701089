@@ -1,0 +1,16 @@
+LEARNER SUCCESS DESK REPORT
+===================================
+Valid records: 0
+Rejected records: 4
+PASS learners: 0
+AT RISK learners: 0
+Distinct programmes: 
+Total fees: R0.00
+
+REJECTED ROWS:
+Row 2: Missing required field: date_registered_on
+Row 3: Missing required field: date_registered_on
+Row 4: Missing required field: date_registered_on
+Row 5: Missing required field: date_registered_on
+
+Final summary: 0 accepted, 4 rejected.
